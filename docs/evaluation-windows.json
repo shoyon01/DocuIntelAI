@@ -1,0 +1,195 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.15.3",
+    "ai_model": null,
+    "embedding_model": null,
+    "worker_count": 2
+  },
+  "dataset": {
+    "files": 10,
+    "labeled_invoices": 12,
+    "synthetic": true
+  },
+  "field_exact_match": {
+    "correct": 96,
+    "expected": 96,
+    "accuracy_percent": 100.0
+  },
+  "present_field_accuracy": {
+    "correct": 95,
+    "expected": 95,
+    "accuracy_percent": 100.0
+  },
+  "missing_field_accuracy": {
+    "correct": 1,
+    "expected": 1
+  },
+  "exact_line_item_sets": {
+    "correct": 12,
+    "expected": 12,
+    "accuracy_percent": 100.0
+  },
+  "unexpected_invoice_ids": 0,
+  "document_success_rate_percent": 90.0,
+  "document_failure_rate_percent": 10.0,
+  "completed_count": 7,
+  "review_count": 2,
+  "failed_count": 1,
+  "mean_processing_seconds": 0.442,
+  "documents": [
+    {
+      "file": "invoice_reference.pdf",
+      "status": "completed",
+      "expected_invoices": 1,
+      "actual_invoices": 1,
+      "correct_fields": 8,
+      "total_fields": 8,
+      "exact_line_item_sets": 1,
+      "processing_seconds": 0.4406,
+      "wall_seconds": 0.659,
+      "methods": {
+        "digital": 1
+      },
+      "mismatches": []
+    },
+    {
+      "file": "two_invoices.pdf",
+      "status": "completed",
+      "expected_invoices": 2,
+      "actual_invoices": 2,
+      "correct_fields": 16,
+      "total_fields": 16,
+      "exact_line_item_sets": 2,
+      "processing_seconds": 0.6141,
+      "wall_seconds": 0.856,
+      "methods": {
+        "digital": 2
+      },
+      "mismatches": []
+    },
+    {
+      "file": "invoice_photo.jpg",
+      "status": "completed",
+      "expected_invoices": 1,
+      "actual_invoices": 1,
+      "correct_fields": 8,
+      "total_fields": 8,
+      "exact_line_item_sets": 1,
+      "processing_seconds": 0.8826,
+      "wall_seconds": 1.142,
+      "methods": {
+        "ocr": 1
+      },
+      "mismatches": []
+    },
+    {
+      "file": "degraded_scan.png",
+      "status": "completed",
+      "expected_invoices": 1,
+      "actual_invoices": 1,
+      "correct_fields": 8,
+      "total_fields": 8,
+      "exact_line_item_sets": 1,
+      "processing_seconds": 0.753,
+      "wall_seconds": 0.981,
+      "methods": {
+        "ocr": 1
+      },
+      "mismatches": []
+    },
+    {
+      "file": "scanned_invoice.pdf",
+      "status": "completed",
+      "expected_invoices": 1,
+      "actual_invoices": 1,
+      "correct_fields": 8,
+      "total_fields": 8,
+      "exact_line_item_sets": 1,
+      "processing_seconds": 0.591,
+      "wall_seconds": 0.896,
+      "methods": {
+        "ocr": 1
+      },
+      "mismatches": []
+    },
+    {
+      "file": "multi_frame.tiff",
+      "status": "completed",
+      "expected_invoices": 2,
+      "actual_invoices": 2,
+      "correct_fields": 16,
+      "total_fields": 16,
+      "exact_line_item_sets": 2,
+      "processing_seconds": 0.8873,
+      "wall_seconds": 0.916,
+      "methods": {
+        "ocr": 2
+      },
+      "mismatches": []
+    },
+    {
+      "file": "invoice_register.xlsx",
+      "status": "review",
+      "expected_invoices": 2,
+      "actual_invoices": 2,
+      "correct_fields": 16,
+      "total_fields": 16,
+      "exact_line_item_sets": 2,
+      "processing_seconds": 0.1036,
+      "wall_seconds": 0.153,
+      "methods": {
+        "spreadsheet": 2
+      },
+      "mismatches": []
+    },
+    {
+      "file": "needs_review.csv",
+      "status": "review",
+      "expected_invoices": 1,
+      "actual_invoices": 1,
+      "correct_fields": 8,
+      "total_fields": 8,
+      "exact_line_item_sets": 1,
+      "processing_seconds": 0.0731,
+      "wall_seconds": 0.115,
+      "methods": {
+        "spreadsheet": 1
+      },
+      "mismatches": []
+    },
+    {
+      "file": "legacy_register.xls",
+      "status": "completed",
+      "expected_invoices": 1,
+      "actual_invoices": 1,
+      "correct_fields": 8,
+      "total_fields": 8,
+      "exact_line_item_sets": 1,
+      "processing_seconds": 0.0476,
+      "wall_seconds": 0.09,
+      "methods": {
+        "spreadsheet": 1
+      },
+      "mismatches": []
+    },
+    {
+      "file": "corrupted.pdf",
+      "status": "failed",
+      "processing_seconds": 0.0239,
+      "wall_seconds": 0.088,
+      "error": "FileDataError: document could not be processed."
+    }
+  ],
+  "stress_test": {
+    "pages": 1000,
+    "file_bytes": 679756,
+    "status": "completed",
+    "units": 1000,
+    "invoices": 1000,
+    "processing_seconds": 19.5761,
+    "wall_seconds": 22.304,
+    "pages_per_second": 51.08,
+    "error": null
+  }
+}

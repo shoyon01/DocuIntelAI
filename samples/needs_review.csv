@@ -1,0 +1,2 @@
+Invoice Number,Invoice Date,Supplier,Customer,Subtotal,Tax,Total,Currency,Description,Quantity,Unit Price,Line Amount
+INV-1010,2026-12-20,Maple Traders,,100.00,5.00,108.00,USD,Envelopes,2,50.00,100.00

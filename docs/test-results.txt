@@ -1,0 +1,24 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_batch_upload (tests.test_system.ApiTests.test_batch_upload) ... ok
+test_failure_retry_and_bad_extension (tests.test_system.ApiTests.test_failure_retry_and_bad_extension) ... ok
+test_semantic_real_code_mocked_embeddings (tests.test_system.ApiTests.test_semantic_real_code_mocked_embeddings) ... ok
+test_upload_detail_search_correction_crossverification (tests.test_system.ApiTests.test_upload_detail_search_correction_crossverification) ... ok
+test_ai_grounding_and_rejection (tests.test_system.UnitTests.test_ai_grounding_and_rejection) ... ok
+test_ai_unavailable (tests.test_system.UnitTests.test_ai_unavailable) ... ok
+test_compare (tests.test_system.UnitTests.test_compare) ... ok
+test_corrupt (tests.test_system.UnitTests.test_corrupt) ... ok
+test_cosine (tests.test_system.UnitTests.test_cosine) ... ok
+test_csv (tests.test_system.UnitTests.test_csv) ... ok
+test_digital_pdf (tests.test_system.UnitTests.test_digital_pdf) ... ok
+test_number_parser (tests.test_system.UnitTests.test_number_parser) ... ok
+test_real_ocr (tests.test_system.UnitTests.test_real_ocr) ... ok
+test_rules_missing_and_conflicting (tests.test_system.UnitTests.test_rules_missing_and_conflicting) ... ok
+test_validation (tests.test_system.UnitTests.test_validation) ... ok
+test_xls (tests.test_system.UnitTests.test_xls) ... ok
+test_xlsx_multiple_sheets (tests.test_system.UnitTests.test_xlsx_multiple_sheets) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 4.824s
+
+OK

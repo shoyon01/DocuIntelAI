@@ -1,0 +1,236 @@
+{
+  "invoice_reference.pdf": [
+    {
+      "invoice_number": "INV-1001",
+      "invoice_date": "2026-12-20",
+      "supplier_name": "Northstar Office",
+      "customer_name": "Atlas Studio",
+      "subtotal": "100.00",
+      "tax": "5.00",
+      "total": "105.00",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Office paper",
+          "quantity": "2",
+          "unit_price": "50.00",
+          "amount": "100.00"
+        }
+      ]
+    }
+  ],
+  "two_invoices.pdf": [
+    {
+      "invoice_number": "INV-1002",
+      "invoice_date": "2026-12-20",
+      "supplier_name": "Harbor Supply",
+      "customer_name": "Atlas Studio",
+      "subtotal": "100.00",
+      "tax": "5.00",
+      "total": "105.00",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Printer toner",
+          "quantity": "2",
+          "unit_price": "50.00",
+          "amount": "100.00"
+        }
+      ]
+    },
+    {
+      "invoice_number": "INV-1003",
+      "invoice_date": "2026-12-20",
+      "supplier_name": "Cedar Logistics",
+      "customer_name": "Atlas Studio",
+      "subtotal": "100.00",
+      "tax": "5.00",
+      "total": "105.00",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Shipping cartons",
+          "quantity": "2",
+          "unit_price": "50.00",
+          "amount": "100.00"
+        }
+      ]
+    }
+  ],
+  "invoice_photo.jpg": [
+    {
+      "invoice_number": "INV-1004",
+      "invoice_date": "2026-12-20",
+      "supplier_name": "Summit Goods",
+      "customer_name": "Atlas Studio",
+      "subtotal": "100.00",
+      "tax": "5.00",
+      "total": "105.00",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Desk mats",
+          "quantity": "2",
+          "unit_price": "50.00",
+          "amount": "100.00"
+        }
+      ]
+    }
+  ],
+  "degraded_scan.png": [
+    {
+      "invoice_number": "INV-1005",
+      "invoice_date": "2026-12-20",
+      "supplier_name": "Riverside Paper",
+      "customer_name": "Atlas Studio",
+      "subtotal": "100.00",
+      "tax": "5.00",
+      "total": "105.00",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Copy paper",
+          "quantity": "2",
+          "unit_price": "50.00",
+          "amount": "100.00"
+        }
+      ]
+    }
+  ],
+  "scanned_invoice.pdf": [
+    {
+      "invoice_number": "INV-1006",
+      "invoice_date": "2026-12-20",
+      "supplier_name": "Pine Office",
+      "customer_name": "Atlas Studio",
+      "subtotal": "100.00",
+      "tax": "5.00",
+      "total": "105.00",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Folders",
+          "quantity": "2",
+          "unit_price": "50.00",
+          "amount": "100.00"
+        }
+      ]
+    }
+  ],
+  "multi_frame.tiff": [
+    {
+      "invoice_number": "INV-1007",
+      "invoice_date": "2026-12-20",
+      "supplier_name": "Metro Supply",
+      "customer_name": "Atlas Studio",
+      "subtotal": "100.00",
+      "tax": "5.00",
+      "total": "105.00",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Labels",
+          "quantity": "2",
+          "unit_price": "50.00",
+          "amount": "100.00"
+        }
+      ]
+    },
+    {
+      "invoice_number": "INV-1008",
+      "invoice_date": "2026-12-20",
+      "supplier_name": "Evergreen Goods",
+      "customer_name": "Atlas Studio",
+      "subtotal": "100.00",
+      "tax": "5.00",
+      "total": "105.00",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Pens",
+          "quantity": "2",
+          "unit_price": "50.00",
+          "amount": "100.00"
+        }
+      ]
+    }
+  ],
+  "invoice_register.xlsx": [
+    {
+      "invoice_number": "INV-1001",
+      "invoice_date": "2026-12-20",
+      "supplier_name": "Northstar Office",
+      "customer_name": "Atlas Studio",
+      "subtotal": "100.00",
+      "tax": "5.00",
+      "total": "105.00",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Office paper",
+          "quantity": "2",
+          "unit_price": "50.00",
+          "amount": "100.00"
+        }
+      ]
+    },
+    {
+      "invoice_number": "INV-1009",
+      "invoice_date": "2026-12-20",
+      "supplier_name": "Orchid Office",
+      "customer_name": "Atlas Studio",
+      "subtotal": "100.00",
+      "tax": "5.00",
+      "total": "105.00",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Notebooks",
+          "quantity": "2",
+          "unit_price": "50.00",
+          "amount": "100.00"
+        }
+      ]
+    }
+  ],
+  "needs_review.csv": [
+    {
+      "invoice_number": "INV-1010",
+      "invoice_date": "2026-12-20",
+      "supplier_name": "Maple Traders",
+      "customer_name": null,
+      "subtotal": "100.00",
+      "tax": "5.00",
+      "total": "108.00",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Envelopes",
+          "quantity": "2",
+          "unit_price": "50.00",
+          "amount": "100.00"
+        }
+      ]
+    }
+  ],
+  "legacy_register.xls": [
+    {
+      "invoice_number": "INV-1011",
+      "invoice_date": "2026-12-20",
+      "supplier_name": "Lakefront Imports",
+      "customer_name": "Atlas Studio",
+      "subtotal": "100.00",
+      "tax": "5.00",
+      "total": "105.00",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Tape",
+          "quantity": "2",
+          "unit_price": "50.00",
+          "amount": "100.00"
+        }
+      ]
+    }
+  ]
+}
